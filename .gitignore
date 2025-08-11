@@ -1,0 +1,3 @@
+// which files to ignored/ not pushed to git
+
+/nodemodules         // giant, no need to push it o giant
